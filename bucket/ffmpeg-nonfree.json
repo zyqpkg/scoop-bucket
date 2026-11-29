@@ -1,5 +1,5 @@
 {
-    "version": "2026-11-08-12-26-cc58378-89ebf7b",
+    "version": "2026-11-29-12-31-f7db05f-89ebf7b",
     "description": "FFmpeg nonfree autobuild with FDK-AAC and DeckLink (AnimMouse)",
     "homepage": "https://github.com/AnimMouse/ffmpeg-autobuild",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AnimMouse/ffmpeg-autobuild/releases/download/2026-11-08-12-26-cc58378-89ebf7b/ffmpeg-cc58378-89ebf7b-win64-nonfree.7z",
-            "hash": "78d5ac51b0d9f9cc05d52a7ed92253ebd3e5bdfa6678c13c9dc8d26269a33de8"
+            "url": "https://github.com/AnimMouse/ffmpeg-autobuild/releases/download/2026-11-29-12-31-f7db05f-89ebf7b/ffmpeg-f7db05f-89ebf7b-win64-nonfree.7z",
+            "hash": "c405805ace79504656da04b7303b19cfc1495ad11ef2c84db29ebbddd61261af"
         },
         "32bit": {
-            "url": "https://github.com/AnimMouse/ffmpeg-autobuild/releases/download/2026-11-08-12-26-cc58378-89ebf7b/ffmpeg-cc58378-89ebf7b-win32-nonfree.7z",
-            "hash": "832efa4911cfee22d5fa69c4dc87df5db6c7476f4ad0990294b00288b86ebd7a"
+            "url": "https://github.com/AnimMouse/ffmpeg-autobuild/releases/download/2026-11-29-12-31-f7db05f-89ebf7b/ffmpeg-f7db05f-89ebf7b-win32-nonfree.7z",
+            "hash": "e035eb51979e04688592b01fb30d8cb9fb5fc07ffb2f22927c20f4df155a3f6c"
         }
     },
     "bin": [
