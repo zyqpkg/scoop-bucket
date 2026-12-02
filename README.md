@@ -18,8 +18,14 @@ scoop install zyqpkg/<app-name>
 
 | App | Description | Version | Updated |
 |-----|-------------|---------|---------|
+| [magpie](bucket/magpie.json) [🌐](https://usemagpie.ai/) | One gateway to pick and route every coding agen... | 0.1.5328 | 2026-12-02 |
+| [magpie-cli](bucket/magpie-cli.json) [🌐](https://usemagpie.ai/) | Terminal-only CLI for Magpie — one gateway to ... | 0.1.5328 | 2026-12-02 |
+| [netcatty](bucket/netcatty.json) [🌐](https://netcatty.app) | SSH workspace, SFTP, and terminals in one | 1.1.99 | 2026-12-02 |
 | [nyaterm-tauri](bucket/nyaterm-tauri.json) [🌐](https://nyaterm.app) | A modern remote terminal workspace (Legacy Taur... | 1.3.2 | 2026-12-02 |
 | [pi-app](bucket/pi-app.json) [🌐](https://github.com/justhil/pi-app) | Desktop app for the pi coding agent runtime wit... | 0.8.2 | 2026-12-02 |
+| [sideloadly](bucket/sideloadly.json) [🌐](https://sideloadly.io) | Sideload IPAs on iOS, Apple Silicon Macs, and A... | 0.80.0 | 2026-12-02 |
+| [wechat](bucket/wechat.json) [🌐](https://www.wechat.com/) | Free messaging and calling app by Tencent | 4.2.1.11 | 2026-12-02 |
+| [zcode](bucket/zcode.json) [🌐](https://zcode.z.ai/en) | A full-featured Agentic Development Environment... | 4.1.2 | 2026-12-02 |
 | [airsnip](bucket/airsnip.json) [🌐](https://github.com/bd-dxg/airsnip) | 1 MB 的 Windows 截图标注工具，绿色免安装单文件... | 1.1.0 | 2026-12-01 |
 | [astrlink](bucket/astrlink.json) [🌐](https://astrlink.com/) | A local AI gateway for AI agents, unifying your... | 0.3.12 | 2026-12-01 |
 | [cindy](bucket/cindy.json) [🌐](https://cindy.app) | Consider it done. The open-source AI agent that... | 0.1.153 | 2026-12-01 |
@@ -36,10 +42,7 @@ scoop install zyqpkg/<app-name>
 | [kiro](bucket/kiro.json) [🌐](https://kiro.dev) | An agentic IDE developed by AWS for structured,... | 1.6.8 | 2026-12-01 |
 | [linger](bucket/linger.json) [🌐](https://heylinger.com) | Open-source personal agent that runs fully on y... | 0.1.14 | 2026-12-01 |
 | [lody](bucket/lody.json) [🌐](https://lody.ai/) | Desktop app to manage all your code agents with... | 0.118.1 | 2026-12-01 |
-| [magpie](bucket/magpie.json) [🌐](https://usemagpie.ai/) | One gateway to pick and route every coding agen... | 0.1.5326 | 2026-12-01 |
-| [magpie-cli](bucket/magpie-cli.json) [🌐](https://usemagpie.ai/) | Terminal-only CLI for Magpie — one gateway to ... | 0.1.5326 | 2026-12-01 |
 | [mirasim](bucket/mirasim.json) [🌐](https://mirasim.ai/) | Collaborative workspace for commanding coding a... | 0.0.858 | 2026-12-01 |
-| [netcatty](bucket/netcatty.json) [🌐](https://netcatty.app) | SSH workspace, SFTP, and terminals in one | 1.1.99 | 2026-12-01 |
 | [omp](bucket/omp.json) [🌐](https://github.com/can1357/oh-my-pi) | AI Coding agent for the terminal — hash-anchor... | 19.4.1 | 2026-12-01 |
 | [openchamber](bucket/openchamber.json) [🌐](https://openchamber.dev/) | Desktop and web interface for OpenCode AI agent | 2.8.2 | 2026-12-01 |
 | [openmausbot](bucket/openmausbot.json) [🌐](https://mausbot.com) | Open-source Grok Bot alternative — local-first... | 0.1.190 | 2026-12-01 |
@@ -48,19 +51,17 @@ scoop install zyqpkg/<app-name>
 | [pibot](bucket/pibot.json) [🌐](https://pibot.space) | Open-source, local-first AI agent team for your... | 0.1.2 | 2026-12-01 |
 | [qodercli](bucket/qodercli.json) [🌐](https://qoder.com) | Qoder CLI - An AI programming assistant for int... | 1.1.103 | 2026-12-01 |
 | [qoderclicn](bucket/qoderclicn.json) [🌐](https://qoder.com.cn) | QoderWork CLI - A local file operation tool for... | 1.1.103 | 2026-12-01 |
-| [sideloadly](bucket/sideloadly.json) [🌐](https://sideloadly.io) | Sideload IPAs on iOS, Apple Silicon Macs, and A... | 0.80.0 | 2026-12-01 |
 | [trae-cli](bucket/trae-cli.json) [🌐](https://docs.trae.cn/cli_get-started-with-trae-cli) | TRAE CLI - a code agent that helps with coding,... | 0.218.0 | 2026-12-01 |
 | [uniterm](bucket/uniterm.json) [🌐](https://uniterm.net) | All-in-one terminal covering SSH, RDP, SFTP, da... | 2.0.1 | 2026-12-01 |
 | [voicebox](bucket/voicebox.json) [🌐](https://voicebox.sh/) | The open-source voice synthesis studio | 0.7.0 | 2026-12-01 |
 | [wsl-dashboard](bucket/wsl-dashboard.json) [🌐](https://github.com/owu/wsl-dashboard) | A modern, high-performance, lightweight, and lo... | 0.14.0 | 2026-12-01 |
-| [zcode](bucket/zcode.json) [🌐](https://zcode.z.ai/en) | A full-featured Agentic Development Environment... | 4.1.2 | 2026-12-01 |
 | [ztools](bucket/ztools.json) [🌐](https://github.com/ZToolsCenter/ZTools) | 高性能、可扩展的应用启动器和插件平台，uTools 的... | 3.3.0 | 2026-12-01 |
 | [apiflow](bucket/apiflow.json) [🌐](https://github.com/trueleaf/apiflow) | Free, AI-Powered API Tool like Postman. Support... | 0.9.85 | 2026-11-30 |
 | [dify-plugin](bucket/dify-plugin.json) [🌐](https://github.com/langgenius/dify-plugin-daemon) | A CLI tool is provided for plugin development o... | 0.6.16 | 2026-11-30 |
 | [ego-lite](bucket/ego-lite.json) [🌐](https://lite.ego.app/) | The fastest browser for AI agents to run browse... | 0.6.4.23 | 2026-11-30 |
 | [iloader](bucket/iloader.json) [🌐](https://iloader.app) | Free open-source iOS sideloading companion — i... | 2.4.3 | 2026-11-30 |
 | [paseo](bucket/paseo.json) [🌐](https://paseo.sh) | Coding agents from your phone, desktop and CLI ... | 0.18.2 | 2026-11-30 |
-| [qwen-code](bucket/qwen-code.json) [🌐](https://qwen.ai/qwencode) | An open-source AI coding agent that lives in yo... | 0.29.1 | 2026-11-30 |
+| [qwen-code](bucket/qwen-code.json) [🌐](https://qwen.ai/qwencode) | An open-source AI coding agent that lives in yo... | 0.29.2 | 2026-11-30 |
 | [snowair](bucket/snowair.json) [🌐](https://github.com/CM-idea/SnowAir) | 轻量化的截图与标注工具，涵盖截图、录屏、演示、... | 0.1.28 | 2026-11-30 |
 | [sshyard](bucket/sshyard.json) [🌐](https://sshyard.com) | Native desktop SSH / SFTP client with terminals... | 1.9.1 | 2026-11-30 |
 | [ffmpeg-nonfree](bucket/ffmpeg-nonfree.json) [🌐](https://github.com/AnimMouse/ffmpeg-autobuild) | FFmpeg nonfree autobuild with FDK-AAC and DeckL... | 2026-11-29-12-3... | 2026-11-29 |
@@ -81,9 +82,8 @@ scoop install zyqpkg/<app-name>
 | [thinkrail](bucket/thinkrail.json) [🌐](https://thinkrail.ai) | The worktree IDE for the pi coding agent | 0.5.0 | 2026-11-27 |
 | [thinkrail-desktop](bucket/thinkrail-desktop.json) [🌐](https://thinkrail.ai) | The worktree IDE for the pi coding agent (Deskt... | 0.5.0 | 2026-11-27 |
 | [todayai](bucket/todayai.json) [🌐](https://todayai.cn) | 懂你所想，为你先行的个人 AI 助理（Today 中国版） | 1.28.1 | 2026-11-27 |
-| [wechat](bucket/wechat.json) [🌐](https://www.wechat.com/) | Free messaging and calling app by Tencent | 4.2.1.11 | 2026-11-27 |
 | [t3code](bucket/t3code.json) [🌐](https://t3.codes) | The open-source control plane for coding agents... | 0.1.13 | 2026-11-26 |
-| [throne](bucket/throne.json) [🌐](https://github.com/throneproj/Throne) | Qt based cross-platform GUI proxy configuration... | 1.4.5 | 2026-11-26 |
+| [throne](bucket/throne.json) [🌐](https://github.com/throneproj/Throne) | Qt based cross-platform GUI proxy configuration... | 1.4.6 | 2026-11-26 |
 | [workbuddy](bucket/workbuddy.json) [🌐](https://www.workbuddy.ai/) | WorkBuddy - AI Agent for Everyday Office Work | 5.11.7.44923190... | 2026-11-26 |
 | [deskbox](bucket/deskbox.json) [🌐](https://github.com/Tianyu199509/DeskBox) | A free, open-source Windows desktop organizer w... | 1.6.2 | 2026-11-25 |
 | [orcaterm](bucket/orcaterm.json) [🌐](https://orcaterm.com/) | OrcaTerm (腾讯云智能终端) - 连接 AI Agent、代码... | 1.6.12 | 2026-11-25 |
