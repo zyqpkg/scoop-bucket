@@ -18,7 +18,7 @@
             "$downloadUrl = $cleanJson.response.apps[0].updatecheck.pipelines[0].operations[0].urls[0].url",
             "Write-Host 'Downloading ego lite browser package...' -ForegroundColor Cyan",
             "$crx3 = \"$dir\\package.crx3\"",
-            "curl.exe -L --retry 3 -s \"$downloadUrl\" -o \"$crx3\"",
+            "curl.exe -L -s --connect-timeout 15 \"$downloadUrl\" -o \"$crx3\"",
             "$stream = [System.IO.File]::OpenRead($crx3)",
             "$buf = New-Object byte[] 12",
             "$stream.Read($buf, 0, 12) | Out-Null",
@@ -59,7 +59,7 @@
         ]
     ],
     "checkver": {
-        "script": "(Invoke-WebRequest -Uri 'https://cdn.ego.app/setup/windows/x64/egoliteSetup.exe' -Method Head -UseBasicParsing).Headers['x-amz-meta-omaha-version']",
+        "script": "(Invoke-WebRequest -Uri 'https://cdn.ego.app/setup/windows/x64/egoliteSetup.exe' -Method Head -UseBasicParsing -TimeoutSec 15).Headers['x-amz-meta-omaha-version']",
         "regex": "([\\d.]+)"
     },
     "autoupdate": {

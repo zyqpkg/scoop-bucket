@@ -38,6 +38,7 @@
     "checkver": {
         "script": [
             "$req = [System.Net.HttpWebRequest]::Create('https://url.i4.cn/bUjmeyaa')",
+            "$req.Timeout = 15000",
             "$req.AllowAutoRedirect = $false",
             "try { $resp = $req.GetResponse() } catch [System.Net.WebException] { $resp = $_.Response }",
             "return $resp.Headers['Location']"
