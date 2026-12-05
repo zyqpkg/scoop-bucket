@@ -1,12 +1,12 @@
 {
-    "version": "0.1.13",
+    "version": "0.1.14",
     "description": "The open-source control plane for coding agents. Orchestrate Claude Code, Codex, OpenCode, Cursor, and Grok from one surface.",
     "homepage": "https://t3.codes",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.13/T3-Code-0.1.13-x64.exe#/dl.7z",
-            "hash": "sha512:d70c6b3438142c72c43fbc576de76889cfc69cc119086b38aefd002f4a827841ae6333969ffae4f2637130e92473c5a829837e9bb6ed251d63d712c1610ec4d4"
+            "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14/T3-Code-0.1.14-x64.exe#/dl.7z",
+            "hash": "sha512:011e3c1d4b9e228a22c22628e6b53fd496f7942279c93fda47c789c305d40780b576b2fc300979dac4edb60406ff9be2643b511868858516004fefd3a9efe7ba"
         }
     },
     "installer": {
