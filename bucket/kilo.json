@@ -1,12 +1,12 @@
 {
-    "version": "7.8.43",
+    "version": "7.8.44",
     "description": "Kilo - all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
     "homepage": "https://github.com/Kilo-Org/kilocode",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.43/kilo-windows-x64.zip",
-            "hash": "671af55571ae5febce45640ea96c0fdc7d541a03187405b4409851b760feea46"
+            "url": "https://github.com/Kilo-Org/kilocode/releases/download/v7.8.44/kilo-windows-x64.zip",
+            "hash": "9478461efdf28e09fc83001d92d8c6bda1c60b427fc23b87c6796372278bc4f4"
         }
     },
     "bin": "kilo.exe",
