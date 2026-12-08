@@ -1,11 +1,11 @@
 {
-    "version": "2.9.8",
+    "version": "2.9.9",
     "description": "Codex App 的外部增强启动器和管理工具，通过 CDP 注入增强功能，不修改 Codex 原始安装文件",
     "homepage": "https://github.com/BigPizzaV3/CodexPlusPlus",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.8/CodexPlusPlus-2.9.8-windows-x64-setup.exe",
-            "hash": "be7ceb3615656a68e10315e617f7756b3d09511bb796e88c778338b85fd9c828"
+            "url": "https://github.com/BigPizzaV3/CodexPlusPlus/releases/download/v2.9.9/CodexPlusPlus-2.9.9-windows-x64-setup.exe",
+            "hash": "c3f8d30d7857fb9260dadbca1bf086e09864853b8e6fbb7532e53b4b9939c0a3"
         }
     },
     "installer": {

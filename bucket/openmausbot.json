@@ -1,12 +1,12 @@
 {
-    "version": "0.1.198",
+    "version": "0.1.199",
     "description": "Open-source Grok Bot alternative — local-first AI bots with a computer they can use",
     "homepage": "https://mausbot.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/milind-soni/OpenMausBot/releases/download/v0.1.198/OpenMausBot-0.1.198-setup.exe#/dl.7z",
-            "hash": "sha512:d8a576142db36948c9abcfcb4d7b9ddcce03e97dc636d7de57a28014c54f5f24e3752fc8e21e3915aa6d143c0ae8ed49c6c70b85e7512544ee83f0964c4dcdae"
+            "url": "https://github.com/milind-soni/OpenMausBot/releases/download/v0.1.199/OpenMausBot-0.1.199-setup.exe#/dl.7z",
+            "hash": "sha512:831718d3c0566e69bc060bda55964b131e1e43075a3b4261a5a890a5329eb8487a2f8bee75e2d26063e36f4aab1618fbce5602d36033b1941aaa8bddd4edd81e"
         }
     },
     "installer": {
