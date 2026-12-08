@@ -1,16 +1,16 @@
 {
-    "version": "0.31.16",
+    "version": "0.31.17",
     "description": "Command line for Cua: sandboxes, Spaces, agents and the cua daemon",
     "homepage": "https://cua.ai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/trycua/cua/releases/download/cua-sdk-v0.31.16/cua-cli-0.31.16-windows-x64.zip",
-            "hash": "7eccb4bd37e74d0db6ffc8fc375449c9303e4b0c13b1dd2fbd17ba67857c99b7"
+            "url": "https://github.com/trycua/cua/releases/download/cua-sdk-v0.31.17/cua-cli-0.31.17-windows-x64.zip",
+            "hash": "54615c31df7dcd15125e32755dd69939ee8f1e85c846e610f86734af07cbe305"
         },
         "arm64": {
-            "url": "https://github.com/trycua/cua/releases/download/cua-sdk-v0.31.16/cua-cli-0.31.16-windows-arm64.zip",
-            "hash": "c239b37708d1636713e1456c6b54acc85dbdc8993f2b5c1d4d33d9e11420fa75"
+            "url": "https://github.com/trycua/cua/releases/download/cua-sdk-v0.31.17/cua-cli-0.31.17-windows-arm64.zip",
+            "hash": "07806fd121914c2420f3e2ea48671942b1ca1a3dac2642129846fbd0483b94d5"
         }
     },
     "bin": "cua.exe",
