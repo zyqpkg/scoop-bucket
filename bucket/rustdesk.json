@@ -1,5 +1,5 @@
 {
-    "version": "1.5.4",
+    "version": "1.5.5",
     "description": "An open-source remote desktop software, written in Rust.",
     "homepage": "https://github.com/rustdesk/rustdesk",
     "license": "AGPL-3.0-only",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.msi#/setup.msi_",
-            "hash": "ed73b724f3e35adadf5c8ec424a03fee88729b37b7553379719a50f2b99c65fd"
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.msi#/setup.msi_",
+            "hash": "ce62a2b8a9071c295eb7a8661854005caeca502a27d99fee377ebc5e775efa8b"
         }
     },
     "installer": {
