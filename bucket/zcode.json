@@ -1,5 +1,5 @@
 {
-    "version": "4.1.2",
+    "version": "4.2.0",
     "description": "A full-featured Agentic Development Environment (ADE) built for Long Horizon Tasks, powered by Z.ai",
     "homepage": "https://zcode.z.ai/en",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.1.2/windows-x64/ZCode-4.1.2-win-x64.exe#/dl.7z",
-            "hash": "6866fdd8398f81ee606d596afb519e2eeca61678233eb73f952872038076ac1d"
+            "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.2.0/windows-x64/ZCode-4.2.0-win-x64.exe#/dl.7z",
+            "hash": "5575bcdd5552ac762ea8eae0bccc8806eb5178bc698712d63a14fb583066cb74"
         }
     },
     "installer": {
