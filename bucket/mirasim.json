@@ -5,7 +5,7 @@
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://cdn-assets.mirasim.ai/mirasim/releases/v0.0.885/Mirasim-0.0.885-win-x64.exe#/dl.7z",
+            "url": "https://cdn-assets.mirasim.ai/mirasim/releases/v0.0.885/Mira-0.0.885-win-x64.exe#/dl.7z",
             "hash": "fc14af18526af2052b716b35d29550506081412e42e6b39012fae27644791a0e",
             "installer": {
                 "script": [
@@ -15,7 +15,7 @@
             }
         },
         "arm64": {
-            "url": "https://cdn-assets.mirasim.ai/mirasim/releases/v0.0.885/Mirasim-0.0.885-win-arm64.exe#/dl.7z",
+            "url": "https://cdn-assets.mirasim.ai/mirasim/releases/v0.0.885/Mira-0.0.885-win-arm64.exe#/dl.7z",
             "hash": "871179815be34667ba46b05d5538a6687ebf4b5d3e877c1e06c661121b25d976",
             "installer": {
                 "script": [
@@ -38,14 +38,14 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://cdn-assets.mirasim.ai/mirasim/releases/v$version/Mirasim-$version-win-x64.exe#/dl.7z",
+                "url": "https://cdn-assets.mirasim.ai/mirasim/releases/v$version/Mira-$version-win-x64.exe#/dl.7z",
                 "hash": {
                     "url": "https://cdn-assets.mirasim.ai/mirasim/releases/latest.json",
                     "jsonpath": "$.win.nsis.x64.sha256"
                 }
             },
             "arm64": {
-                "url": "https://cdn-assets.mirasim.ai/mirasim/releases/v$version/Mirasim-$version-win-arm64.exe#/dl.7z",
+                "url": "https://cdn-assets.mirasim.ai/mirasim/releases/v$version/Mira-$version-win-arm64.exe#/dl.7z",
                 "hash": {
                     "url": "https://cdn-assets.mirasim.ai/mirasim/releases/latest.json",
                     "jsonpath": "$.win.nsis.arm64.sha256"

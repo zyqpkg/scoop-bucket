@@ -62,7 +62,8 @@ jobs:
           }
 
           if ($failedApps.Count -gt 0) {
-              Write-Host "::warning::The following $($failedApps.Count) app(s) failed checkver: $($failedApps -join ', ')"
+              Set-Content -Path (Join-Path $env:GITHUB_WORKSPACE '.checkver-failed') -Value $failedApps
+              Write-Host "::error::The following $($failedApps.Count) app(s) failed checkver: $($failedApps -join ', ')"
           }
           Write-Host "Checkver run finished. Proceeding to README update and commit."
 
@@ -86,4 +87,13 @@ jobs:
             git push
           } else {
             Write-Host "No manifest changes, skip commit."
+          }
+
+      - name: Fail if any manifest failed checkver
+        shell: pwsh
+        run: |
+          $failedFile = Join-Path $env:GITHUB_WORKSPACE '.checkver-failed'
+          if (Test-Path $failedFile) {
+            $apps = @(Get-Content $failedFile)
+            throw "$($apps.Count) app(s) failed checkver: $($apps -join ', ')"
           }
