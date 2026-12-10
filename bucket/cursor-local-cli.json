@@ -7,7 +7,8 @@
         "url": "https://cursor.com/terms-of-service"
     },
     "notes": [
-        "Commands: cursor-agent-local, agent-local.",
+        "Commands: cursor-agent-local, agent-local, agent-cli-local, local-agent, cursor-local-cli.",
+        "Note: 'cursor-local' is the GUI app from the same bucket; this package only provides the CLI.",
         "This is the agent-cli-local build: it can run against a private gateway via --base-url or CURSOR_LOCAL_AGENT_BASE_URL.",
         "The regular cloud CLI is available as 'cursor-cli' in this bucket.",
         "Update with 'scoop update cursor-local-cli'. Do not use 'agent-local update', as it conflicts with the Scoop layout."
@@ -28,6 +29,18 @@
         [
             "cursor-agent-local.cmd",
             "agent-local"
+        ],
+        [
+            "cursor-agent-local.cmd",
+            "agent-cli-local"
+        ],
+        [
+            "cursor-agent-local.cmd",
+            "local-agent"
+        ],
+        [
+            "cursor-agent-local.cmd",
+            "cursor-local-cli"
         ]
     ],
     "checkver": {
