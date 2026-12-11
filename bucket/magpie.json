@@ -1,16 +1,16 @@
 {
-    "version": "0.1.6104",
+    "version": "0.1.6181",
     "description": "One gateway to pick and route every coding agent's LLM API (GUI & CLI)",
     "homepage": "https://usemagpie.ai/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6104/magpie-windows-amd64.exe#/magpie.exe",
-            "hash": "63582ac70592f77707cc0daa3cc95740bb472dfbcdf2df9181cac706459286d2"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6181/magpie-windows-amd64.exe#/magpie.exe",
+            "hash": "1d998f8128bd208d387b23e319ba3dcd33f892a03f0cd28d746bab95d3ce430e"
         },
         "arm64": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6104/magpie-windows-arm64.exe#/magpie.exe",
-            "hash": "8a1089cf5fa0013615ba5d7e1d0b602285b85f017a3471bf5b9144fed60b1e38"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6181/magpie-windows-arm64.exe#/magpie.exe",
+            "hash": "75dec5745557dd51481a2f986df45251412f67d713b2df2155443badbe88d94b"
         }
     },
     "bin": "magpie.exe",
