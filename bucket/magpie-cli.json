@@ -1,5 +1,5 @@
 {
-    "version": "0.1.6343",
+    "version": "0.1.6426",
     "description": "Terminal-only CLI for Magpie — one gateway to pick and route every coding agent's LLM API",
     "homepage": "https://usemagpie.ai/",
     "license": "MIT",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6343/magpie-cli-windows-amd64.exe#/magpie-cli.exe",
-            "hash": "7e31bf89382c5b2ddb6a793dba50e1d16405f7c341908e02b136df7763c8fdb5"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6426/magpie-cli-windows-amd64.exe#/magpie-cli.exe",
+            "hash": "a293608114df04a99cf424cf724744c35a14e741c71aee4c2eda34bdbca2c465"
         },
         "arm64": {
-            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6343/magpie-cli-windows-arm64.exe#/magpie-cli.exe",
-            "hash": "dc1b5711e3e7e98b2aab609befbd151fa08c63839c7f56012437b4816c504bac"
+            "url": "https://github.com/yetone/magpie-releases/releases/download/v0.1.6426/magpie-cli-windows-arm64.exe#/magpie-cli.exe",
+            "hash": "9ab4858f77fb59a59a4251f0e1672d1a6ad3df3314cba6bcc29c52bc308aeeab"
         }
     },
     "bin": [

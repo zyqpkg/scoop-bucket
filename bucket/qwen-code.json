@@ -1,12 +1,12 @@
 {
-    "version": "0.29.10",
+    "version": "0.30.0",
     "description": "An open-source AI coding agent that lives in your terminal.",
     "homepage": "https://qwen.ai/qwencode",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/QwenLM/qwen-code/releases/download/v0.29.10/qwen-code-win-x64.zip",
-            "hash": "08e34552d925f9b845ff0df3806f93fe04e205cedd271058957e3c4cf9ef1aea"
+            "url": "https://github.com/QwenLM/qwen-code/releases/download/v0.30.0/qwen-code-win-x64.zip",
+            "hash": "eb7efd97697e3eea4ec76b5fcff640f4f237c44fb6158ecb4db0f6c804f6e350"
         }
     },
     "extract_dir": "qwen-code",

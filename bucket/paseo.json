@@ -1,5 +1,5 @@
 {
-    "version": "0.21.2",
+    "version": "0.21.3",
     "description": "Coding agents from your phone, desktop and CLI (Desktop Edition)",
     "homepage": "https://paseo.sh",
     "license": "AGPL-3.0-only",
@@ -14,12 +14,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/getpaseo/paseo/releases/download/v0.21.2/Paseo-Setup-0.21.2-x64.exe#/dl.7z",
-            "hash": "sha512:f752b054d6f98856166dafbc3031ed09fc945c0119dfa70378ec8b0a5fff2b306d659a3bef57b5a04f15e93b840cf4cc37380b3f5714c6218695c9f6abbeb3fe"
+            "url": "https://github.com/getpaseo/paseo/releases/download/v0.21.3/Paseo-Setup-0.21.3-x64.exe#/dl.7z",
+            "hash": "sha512:397d3ad2d9cdc8c04b4df9c48b06a98aa4cfe772939613a13dd287085f2eaf7309ab57ee78794b27cd159ad937fcdd04b5c8f405eea714c42968103ff246abf1"
         },
         "arm64": {
-            "url": "https://github.com/getpaseo/paseo/releases/download/v0.21.2/Paseo-Setup-0.21.2-arm64.exe#/dl.7z",
-            "hash": "sha512:e30c90c89ac9afe0d0495f3899632080775a714625c7a57dc4dc3f63f1c084826d5b11c82b184a8784347512365f15e94f2a8b6585b499662c3d258c4b0cadb2"
+            "url": "https://github.com/getpaseo/paseo/releases/download/v0.21.3/Paseo-Setup-0.21.3-arm64.exe#/dl.7z",
+            "hash": "sha512:7ead88020b6fb8b5e4109bb8b9074cc850e79281245158c8b938f86cf207c77f541a8797172b24dad68d45531c20634c0b901747d9b93981aaed9b10a45b761c"
         }
     },
     "installer": {
