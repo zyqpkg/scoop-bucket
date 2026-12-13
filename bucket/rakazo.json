@@ -1,12 +1,12 @@
 {
-    "version": "0.26.0",
+    "version": "0.28.1",
     "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
     "homepage": "https://rakazo.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/elie222/rakazo/releases/download/v0.26.0/Rakazo-Setup-0.26.0.exe#/dl.7z",
-            "hash": "fe47c3c9d198a988412859149a869bc59db0a3cf39cbd939579b1f12b6f2eb25"
+            "url": "https://github.com/elie222/rakazo/releases/download/v0.28.1/Rakazo-Setup-0.28.1.exe#/dl.7z",
+            "hash": "17589a2ab30194e9ead3505f7118cc14215874d9e3321d624f16ed953df21439"
         }
     },
     "installer": {
