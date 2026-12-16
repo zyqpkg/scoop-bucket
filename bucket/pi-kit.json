@@ -1,16 +1,16 @@
 {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "description": "An open-source desktop app for coding agents (pi-kit)",
     "homepage": "https://pi-kit.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Soverius-AI/pi-kit/releases/download/v1.0.5/pi-kit-1.0.5-win-x64.exe#/dl.7z",
-            "hash": "2ac463b55b12a61f9d6918b495448ce903b58b419aa7fc74863e0aef0fe55918"
+            "url": "https://github.com/Soverius-AI/pi-kit/releases/download/v1.0.6/pi-kit-1.0.6-win-x64.exe#/dl.7z",
+            "hash": "c3b14497855d05dc5c700977ded88c4bb8a294e5e71401bab3650260d8e3f0d8"
         },
         "arm64": {
-            "url": "https://github.com/Soverius-AI/pi-kit/releases/download/v1.0.5/pi-kit-1.0.5-win-arm64.exe#/dl.7z",
-            "hash": "97c931a09523f52542be8c0c5cbe1d3f12696bcdf52f1cf21b32156e82b65e08"
+            "url": "https://github.com/Soverius-AI/pi-kit/releases/download/v1.0.6/pi-kit-1.0.6-win-arm64.exe#/dl.7z",
+            "hash": "f14bdb60faddff470c40b9fefdfb865e7ecd84bb1a4b170012a41b81ce810e17"
         }
     },
     "installer": {
