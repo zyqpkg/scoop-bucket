@@ -1,10 +1,10 @@
 {
-    "version": "0.17.4.102.fc26b97",
+    "version": "0.18.0.0.4a21139",
     "homepage": "https://rime.im/",
     "license": "GPL-3.0-or-later",
     "description": "Rime for Windows (Nightly Build)",
-    "url": "https://github.com/rime/weasel/releases/download/latest/weasel-0.17.4.102.fc26b97-installer.exe#/dl.7z",
-    "hash": "cfb712dd90982e3bdea91a720725ade4c1b4f64a5b5c043e56bade1b6649bf57",
+    "url": "https://github.com/rime/weasel/releases/download/latest/weasel-0.18.0.0.4a21139-installer.exe#/dl.7z",
+    "hash": "bb6351987296578a2fec38d67d68ef86ecc56c2bce00254ccf062bf57f579eca",
     "pre_install": [
         "if(!(Test-Path \"$dir\\Rime\")) {New-Item \"$dir\\Rime\" -ItemType Directory | Out-Null} ",
         "& \"$dir\\WeaselSetup.exe\" /i",
