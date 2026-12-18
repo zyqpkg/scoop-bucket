@@ -1,12 +1,12 @@
 {
-    "version": "2.10.2",
+    "version": "2.11.0",
     "description": "Desktop and web interface for OpenCode AI agent",
     "homepage": "https://openchamber.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/openchamber/openchamber/releases/download/v2.10.2/OpenChamber-2.10.2-win-x64.exe#/dl.7z",
-            "hash": "sha512:ed9af78c90adbc669f0b35ed31dbef1c79a09fde06bc502fce285455b97d21cad635f4c2c2bc312446686eab0d78cb2e621e6be04bf30b9fd34b66db6d97a2a7"
+            "url": "https://github.com/openchamber/openchamber/releases/download/v2.11.0/OpenChamber-2.11.0-win-x64.exe#/dl.7z",
+            "hash": "sha512:1c7ab8276e6571f470aea0e66252b4d8d6c55fe547178ef1f3e276b44466062f5e13e403ad4262843a36def7930098043ae767bf56ca5ca6a4cdd9acd4444779"
         }
     },
     "installer": {
