@@ -1,16 +1,16 @@
 {
-    "version": "0.44.7",
+    "version": "0.44.8",
     "description": "Desktop app for computer-use agents: local sandboxes, remote computers and agent skills",
     "homepage": "https://cua.ai",
     "license": "FSL-1.1-MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/trycua/cua/releases/download/cua-spaces-v0.44.7/Cua-Spaces-Setup-0.44.7-x64.exe#/dl.7z",
-            "hash": "54698289e48f21f9429256484c50413d12b0df7a587b550d39d5f3c829ee2014"
+            "url": "https://github.com/trycua/cua/releases/download/cua-spaces-v0.44.8/Cua-Spaces-Setup-0.44.8-x64.exe#/dl.7z",
+            "hash": "205c5cbdaa4e2c094ee02b9c26be6e3a189c386830c9498e973152730b59258c"
         },
         "arm64": {
-            "url": "https://github.com/trycua/cua/releases/download/cua-spaces-v0.44.7/Cua-Spaces-Setup-0.44.7-arm64.exe#/dl.7z",
-            "hash": "6e7be46cb77d79cad6352809a3442cf524c9c022ab1a36bac13b0c6aa58ca937"
+            "url": "https://github.com/trycua/cua/releases/download/cua-spaces-v0.44.8/Cua-Spaces-Setup-0.44.8-arm64.exe#/dl.7z",
+            "hash": "5f4ea392525dc6d82b5b303dc5f583d2e346832c38eb526f32c77dcea672838d"
         }
     },
     "installer": {
