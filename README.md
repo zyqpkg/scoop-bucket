@@ -29,6 +29,8 @@ scoop install zyqpkg/<app-name>
 | [omp](bucket/omp.json) [🌐](https://github.com/can1357/oh-my-pi) | AI Coding agent for the terminal — hash-anchor... | 19.8.11 | 2026-12-23 |
 | [openmausbot](bucket/openmausbot.json) [🌐](https://mausbot.com) | Open-source Grok Bot alternative — local-first... | 0.1.215 | 2026-12-23 |
 | [paseo](bucket/paseo.json) [🌐](https://paseo.sh) | Coding agents from your phone, desktop and CLI ... | 0.22.4 | 2026-12-23 |
+| [pi-bolt](bucket/pi-bolt.json) [🌐](https://github.com/opensec-git/Pi-Bolt) | Pi, the coding agent, compiled ahead of time to... | 1.6.0 | 2026-12-23 |
+| [pi-go](bucket/pi-go.json) [🌐](https://github.com/dimetron/pi-go) | A terminal-based coding agent built on Google A... | 0.5.0 | 2026-12-23 |
 | [rebased](bucket/rebased.json) [🌐](https://github.com/DetachHead/rebased) | A git client based on the IntelliJ platform. | 1.1.26 | 2026-12-23 |
 | [snowair](bucket/snowair.json) [🌐](https://github.com/CM-idea/SnowAir) | 轻量化的截图与标注工具，涵盖截图、录屏、演示、... | 0.1.35 | 2026-12-23 |
 | [air-cli](bucket/air-cli.json) [🌐](https://www.jetbrains.com/help/air/cli-quickstart.html) | JetBrains Air CLI - run supported AI coding age... | 3.3.0 | 2026-12-22 |
@@ -71,7 +73,6 @@ scoop install zyqpkg/<app-name>
 | [appubot](bucket/appubot.json) [🌐](https://appu.bot/) | Open-source AI teammates that work in the real ... | 2026.1220.1 | 2026-12-19 |
 | [mangodisk](bucket/mangodisk.json) [🌐](https://mangodisk.app/) | Safety-first disk cleaner and space analyzer, w... | 3.0.2 | 2026-12-19 |
 | [mangodisk-cli](bucket/mangodisk-cli.json) [🌐](https://mangodisk.app/) | Command-line interface for MangoDisk — safety-... | 3.0.2 | 2026-12-19 |
-| [pi-bolt](bucket/pi-bolt.json) [🌐](https://github.com/opensec-git/Pi-Bolt) | Pi, the coding agent, compiled ahead of time to... | 1.5.0 | 2026-12-19 |
 | [syncclipboard](bucket/syncclipboard.json) [🌐](https://github.com/Jeric-X/SyncClipboard) | 跨平台剪贴板同步方案 / Cross-Platform Cipboard ... | 3.3.6 | 2026-12-19 |
 | [t3code](bucket/t3code.json) [🌐](https://t3.codes) | The open-source control plane for coding agents... | 0.1.17 | 2026-12-19 |
 | [todayai](bucket/todayai.json) [🌐](https://todayai.cn) | 懂你所想，为你先行的个人 AI 助理（Today 中国版） | 1.31.0 | 2026-12-19 |
