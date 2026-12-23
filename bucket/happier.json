@@ -1,0 +1,41 @@
+{
+    "version": "0.2.29",
+    "description": "Multi-device control room for orchestrating AI coding agents (Claude Code, Codex, OpenCode, Pi, Cursor, Grok, Kimi, Qwen and more), fully end-to-end encrypted",
+    "homepage": "https://happier.dev",
+    "license": "MIT",
+    "notes": [
+        "Happier 桌面端首次运行时会在应用内通过内置的 hsetup 完成 CLI 和守护进程的设置。",
+        "CLI 也可单独通过 npm 安装：npm install -g @happier-dev/cli",
+        "桌面端基于 Tauri，需要 Microsoft Edge WebView2 运行时（Windows 11 通常已内置）。"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/happier-dev/happier/releases/download/ui-desktop-v0.2.29/happier-ui-desktop-windows-x86_64-v0.2.29.exe#/dl.7z",
+            "hash": "d75c0f43e81333ae88fd26d8bf7c8096ef4a3399763a98de674f199972398ad7"
+        }
+    },
+    "installer": {
+        "script": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue"
+    },
+    "shortcuts": [
+        [
+            "happier-desktop.exe",
+            "Happier"
+        ]
+    ],
+    "checkver": {
+        "url": "https://github.com/happier-dev/happier/releases/download/ui-desktop-stable/latest.json",
+        "jsonpath": "$.version"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/happier-dev/happier/releases/download/ui-desktop-v$version/happier-ui-desktop-windows-x86_64-v$version.exe#/dl.7z",
+                "hash": {
+                    "url": "https://github.com/happier-dev/happier/releases/download/ui-desktop-v$version/checksums-happier-ui-desktop-v$version.txt",
+                    "regex": "(?m)^($sha256)\\s+$basename"
+                }
+            }
+        }
+    }
+}
