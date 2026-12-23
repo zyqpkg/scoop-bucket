@@ -30,7 +30,6 @@ scoop install zyqpkg/<app-name>
 | [openmausbot](bucket/openmausbot.json) [🌐](https://mausbot.com) | Open-source Grok Bot alternative — local-first... | 0.1.215 | 2026-12-23 |
 | [paseo](bucket/paseo.json) [🌐](https://paseo.sh) | Coding agents from your phone, desktop and CLI ... | 0.22.4 | 2026-12-23 |
 | [pi-bolt](bucket/pi-bolt.json) [🌐](https://github.com/opensec-git/Pi-Bolt) | Pi, the coding agent, compiled ahead of time to... | 1.6.0 | 2026-12-23 |
-| [pi-go](bucket/pi-go.json) [🌐](https://github.com/dimetron/pi-go) | A terminal-based coding agent built on Google A... | 0.5.0 | 2026-12-23 |
 | [rebased](bucket/rebased.json) [🌐](https://github.com/DetachHead/rebased) | A git client based on the IntelliJ platform. | 1.1.26 | 2026-12-23 |
 | [snowair](bucket/snowair.json) [🌐](https://github.com/CM-idea/SnowAir) | 轻量化的截图与标注工具，涵盖截图、录屏、演示、... | 0.1.35 | 2026-12-23 |
 | [air-cli](bucket/air-cli.json) [🌐](https://www.jetbrains.com/help/air/cli-quickstart.html) | JetBrains Air CLI - run supported AI coding age... | 3.3.0 | 2026-12-22 |
