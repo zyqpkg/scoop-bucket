@@ -1,10 +1,10 @@
 {
-    "version": "0.15.0",
+    "version": "0.16.0",
     "description": "水杉输入法 - 开源的 Windows TSF 输入法 (Metasequoia IME)。安装包为全局安装，程序文件写入 C:\\Program Files\\metasequoiaime，需要管理员权限",
     "homepage": "https://github.com/metasequoiaime/MSIME-Windows",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/metasequoiaime/MSIME-Windows/releases/download/v0.15.0/MetasequoiaIME_Setup_v0.15.0.exe",
-    "hash": "f1a8fcc1d33dbb708fd161ed52040b3d45ae52582ce6bc540a4defa3cecfea0a",
+    "url": "https://github.com/metasequoiaime/MSIME-Windows/releases/download/v0.16.0/MetasequoiaIME_Setup_v0.16.0.exe",
+    "hash": "9927b5b7580315ad54bd3eae261ae70790641a28a0943ded2fe2603944f71f87",
     "installer": {
         "script": [
             "if (-not (is_admin)) { error 'Administrator privileges are required to install the IME (TSF DLL must be registered in System32/SysWOW64).'; break }",
