@@ -1,12 +1,12 @@
 {
-    "version": "5.12.5.46571376-fa32a818",
+    "version": "5.13.4.47406245-82cc282b",
     "description": "WorkBuddy - AI Agent for Everyday Office Work",
     "homepage": "https://www.workbuddy.ai/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://download.codebuddy.ai/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.12.5.46571376-fa32a818.exe#dl.7z",
-            "hash": "db76c937ebd6d61f133d9b620e1105111e32d9bbe83b975b47eb7d4eee91b6f7",
+            "url": "https://download.codebuddy.ai/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.13.4.47406245-82cc282b.exe#dl.7z",
+            "hash": "b4deae9d93027757ebb349c4aad7849b06cab8f8e78ccaa6bd02509cc23fac7e",
             "installer": {
                 "script": [
                     "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
