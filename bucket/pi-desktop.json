@@ -1,12 +1,12 @@
 {
-    "version": "0.25.1",
+    "version": "0.25.2",
     "description": "Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins",
     "homepage": "https://github.com/vastsa/PI-Desktop",
     "license": "LGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vastsa/PI-Desktop/releases/download/v0.25.1/PI-Desktop-Setup-0.25.1.exe#/dl.7z",
-            "hash": "sha512:4aa846d9db7f8f739ca831d6225a177064aebf726bd688f0a3bb50a2b4a67ec3b7952eea85aff3f30dfed753fc94732ad1dcc8d2b893d2e77b27825441f88abd"
+            "url": "https://github.com/vastsa/PI-Desktop/releases/download/v0.25.2/PI-Desktop-Setup-0.25.2.exe#/dl.7z",
+            "hash": "sha512:12ad546ae957c9ad5bc34f577262ae6abb9c90025add616add4ebc765ec5729d28d28f271b5e08120fdbb8a7a12862ec05f6335c9c5eeeaacb753f8f3d6429ac"
         }
     },
     "installer": {
