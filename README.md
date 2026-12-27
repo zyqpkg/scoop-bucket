@@ -18,14 +18,14 @@ scoop install zyqpkg/<app-name>
 
 | App | Description | Version | Updated |
 |-----|-------------|---------|---------|
-| [alma](bucket/alma.json) [🌐](https://alma.now) | A powerful harness of its own, and the best her... | 0.4.3129 | 2026-12-27 |
+| [alma](bucket/alma.json) [🌐](https://alma.now) | A powerful harness of its own, and the best her... | 0.4.3130 | 2026-12-27 |
 | [cua-cli](bucket/cua-cli.json) [🌐](https://cua.ai) | Command line for Cua: sandboxes, Spaces, agents... | 0.35.14 | 2026-12-27 |
 | [cua-spaces](bucket/cua-spaces.json) [🌐](https://cua.ai) | Desktop app for computer-use agents: local sand... | 0.45.27 | 2026-12-27 |
 | [cua-spacesd](bucket/cua-spacesd.json) [🌐](https://cua.ai) | Daemon that runs inside a Cua Space: processes,... | 0.24.6 | 2026-12-27 |
 | [ferry](bucket/ferry.json) [🌐](https://ferryremote.com/) | Privacy-first remote desktop client: connects t... | 1.0.22 | 2026-12-27 |
 | [magpie](bucket/magpie.json) [🌐](https://usemagpie.ai/) | One gateway to pick and route every coding agen... | 0.1.7844 | 2026-12-27 |
 | [magpie-cli](bucket/magpie-cli.json) [🌐](https://usemagpie.ai/) | Terminal-only CLI for Magpie — one gateway to ... | 0.1.7844 | 2026-12-27 |
-| [mirasim](bucket/mirasim.json) [🌐](https://mirasim.ai/) | Collaborative workspace for commanding coding a... | 0.0.933 | 2026-12-27 |
+| [mirasim](bucket/mirasim.json) [🌐](https://mirasim.ai/) | Collaborative workspace for commanding coding a... | 0.0.934 | 2026-12-27 |
 | [openchamber](bucket/openchamber.json) [🌐](https://openchamber.dev/) | Desktop and web interface for OpenCode AI agent | 2.12.1 | 2026-12-27 |
 | [orca](bucket/orca.json) [🌐](https://github.com/stablyai/orca) | Orca - an AI-native desktop IDE that turns natu... | 1.4.324 | 2026-12-27 |
 | [rakazo](bucket/rakazo.json) [🌐](https://rakazo.com) | Open-source Grok Bot alternative. Choose your o... | 0.46.0 | 2026-12-27 |
