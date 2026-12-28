@@ -1,12 +1,12 @@
 {
-    "version": "1.4.324",
+    "version": "1.4.325",
     "description": "Orca - an AI-native desktop IDE that turns natural language into full-stack applications. Build, run, and ship apps with an agentic interface.",
     "homepage": "https://github.com/stablyai/orca",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stablyai/orca/releases/download/v1.4.324/orca-windows-setup.exe#/dl.7z",
-            "hash": "1d3471e78a89ebb2cb3aa6a0990fdc835322b3edb01a1ecf2ee6d1340eece095"
+            "url": "https://github.com/stablyai/orca/releases/download/v1.4.325/orca-windows-setup.exe#/dl.7z",
+            "hash": "c7e2eda7e872f98674b30a7dbad6d443d958a1cde0f1f711670dfab130735805"
         }
     },
     "pre_install": [
