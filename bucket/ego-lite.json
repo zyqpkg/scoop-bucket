@@ -1,12 +1,12 @@
 {
-    "version": "0.6.6.28",
+    "version": "0.6.6.32",
     "description": "The fastest browser for AI agents to run browser automation (ego lite)",
     "homepage": "https://lite.ego.app/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://cdn.ego.app/setup/windows/x64/egoliteSetup.exe",
-            "hash": "4baa2adf80b6f7152caa9bbfaa6fbd4c214f7fccd389a96a54533d416c3edf66"
+            "hash": "5ba7bbbc78b8a9edbe7b4d4f2c26607d823b048e638414861d5bac1fc63067d4"
         }
     },
     "installer": {
