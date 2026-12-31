@@ -18,48 +18,49 @@ scoop install zyqpkg/<app-name>
 
 | App | Description | Version | Updated |
 |-----|-------------|---------|---------|
-| [alma](bucket/alma.json) [🌐](https://alma.now) | A powerful harness of its own, and the best her... | 0.4.3220 | 2026-12-30 |
-| [astrlink](bucket/astrlink.json) [🌐](https://astrlink.com/) | A local AI gateway for AI agents, unifying your... | 0.4.4 | 2026-12-30 |
+| [alma](bucket/alma.json) [🌐](https://alma.now) | A powerful harness of its own, and the best her... | 0.4.3226 | 2026-12-31 |
+| [altserver](bucket/altserver.json) [🌐](https://altstore.io/) | A home for apps that push the boundaries of iOS... | 1.8.8 | 2026-12-31 |
+| [astrlink](bucket/astrlink.json) [🌐](https://astrlink.com/) | A local AI gateway for AI agents, unifying your... | 0.4.4 | 2026-12-31 |
+| [cua-cli](bucket/cua-cli.json) [🌐](https://cua.ai) | Command line for Cua: sandboxes, Spaces, agents... | 0.36.28 | 2026-12-31 |
+| [cua-spaces](bucket/cua-spaces.json) [🌐](https://cua.ai) | Desktop app for computer-use agents: local sand... | 0.46.63 | 2026-12-31 |
+| [cua-spacesd](bucket/cua-spacesd.json) [🌐](https://cua.ai) | Daemon that runs inside a Cua Space: processes,... | 0.28.11 | 2026-12-31 |
+| [cursor](bucket/cursor.json) [🌐](https://www.cursor.com/) | The AI Code Editor | 3.37.9 | 2026-12-31 |
+| [cursor-local](bucket/cursor-local.json) [🌐](https://cursor.com/) | Cursor Local (Private Inference) - the Cursor A... | 3.37.9 | 2026-12-31 |
+| [ferry](bucket/ferry.json) [🌐](https://ferryremote.com/) | Privacy-first remote desktop client: connects t... | 1.0.26 | 2026-12-31 |
+| [grok-build](bucket/grok-build.json) [🌐](https://grok.com/product/build) | Grok Build - the Cursor-based AI code editor fr... | 3.37.9 | 2026-12-31 |
+| [kiro](bucket/kiro.json) [🌐](https://kiro.dev) | An agentic IDE developed by AWS for structured,... | 1.7.124 | 2026-12-31 |
+| [magpie](bucket/magpie.json) [🌐](https://usemagpie.ai/) | One gateway to pick and route every coding agen... | 0.1.8110 | 2026-12-31 |
+| [magpie-cli](bucket/magpie-cli.json) [🌐](https://usemagpie.ai/) | Terminal-only CLI for Magpie — one gateway to ... | 0.1.8110 | 2026-12-31 |
+| [omp](bucket/omp.json) [🌐](https://github.com/can1357/oh-my-pi) | AI Coding agent for the terminal — hash-anchor... | 19.9.1 | 2026-12-31 |
 | [Chatbox](bucket/Chatbox.json) [🌐](https://chatboxai.app/) | User-friendly Desktop Client App for AI Models/... | 1.25.3 | 2026-12-30 |
 | [cindy](bucket/cindy.json) [🌐](https://cindy.app) | Consider it done. The open-source AI agent that... | 0.1.216 | 2026-12-30 |
 | [cindycn](bucket/cindycn.json) [🌐](https://cindy.cn) | Cindy (国内版) - 想到，就能做到。开源、开箱即用... | 0.1.216 | 2026-12-30 |
-| [cua-cli](bucket/cua-cli.json) [🌐](https://cua.ai) | Command line for Cua: sandboxes, Spaces, agents... | 0.36.28 | 2026-12-30 |
-| [cua-spaces](bucket/cua-spaces.json) [🌐](https://cua.ai) | Desktop app for computer-use agents: local sand... | 0.46.59 | 2026-12-30 |
-| [cua-spacesd](bucket/cua-spacesd.json) [🌐](https://cua.ai) | Daemon that runs inside a Cua Space: processes,... | 0.28.10 | 2026-12-30 |
 | [deepchat](bucket/deepchat.json) [🌐](https://github.com/thinkinaixyz/deepchat) | A smart assistant that connects powerful AI to ... | 1.2.1 | 2026-12-30 |
 | [feishu](bucket/feishu.json) [🌐](https://www.feishu.cn/) | Connect with teammates anytime and anywhere | 8.13.10 | 2026-12-30 |
 | [grok-bot](bucket/grok-bot.json) [🌐](https://x.ai/bot) | Always-on AI agents from xAI and Cursor that wo... | 1.17.0 | 2026-12-30 |
-| [hfs](bucket/hfs.json) [🌐](https://rejetto.com/hfs) | A web file server to run on your computer | 3.4.4 | 2026-12-30 |
-| [kiro](bucket/kiro.json) [🌐](https://kiro.dev) | An agentic IDE developed by AWS for structured,... | 1.7.124 | 2026-12-30 |
+| [hfs](bucket/hfs.json) [🌐](https://rejetto.com/hfs) | A web file server to run on your computer | 3.4.5 | 2026-12-30 |
 | [linger](bucket/linger.json) [🌐](https://heylinger.com) | Open-source personal agent that runs fully on y... | 0.2.10 | 2026-12-30 |
-| [magpie](bucket/magpie.json) [🌐](https://usemagpie.ai/) | One gateway to pick and route every coding agen... | 0.1.8096 | 2026-12-30 |
-| [magpie-cli](bucket/magpie-cli.json) [🌐](https://usemagpie.ai/) | Terminal-only CLI for Magpie — one gateway to ... | 0.1.8096 | 2026-12-30 |
 | [mirasim](bucket/mirasim.json) [🌐](https://mirasim.ai/) | Collaborative workspace for commanding coding a... | 0.1.1 | 2026-12-30 |
 | [nyaterm](bucket/nyaterm.json) [🌐](https://nyaterm.app) | A modern remote terminal workspace | 2.2.1 | 2026-12-30 |
-| [omp](bucket/omp.json) [🌐](https://github.com/can1357/oh-my-pi) | AI Coding agent for the terminal — hash-anchor... | 19.9.1 | 2026-12-30 |
 | [orca](bucket/orca.json) [🌐](https://github.com/stablyai/orca) | Orca - an AI-native desktop IDE that turns natu... | 1.4.328 | 2026-12-30 |
 | [paseo](bucket/paseo.json) [🌐](https://paseo.sh) | Coding agents from your phone, desktop and CLI ... | 0.23.2 | 2026-12-30 |
 | [pi-bolt](bucket/pi-bolt.json) [🌐](https://github.com/opensec-git/Pi-Bolt) | Pi, the coding agent, compiled ahead of time to... | 1.7.4 | 2026-12-30 |
 | [qodercli](bucket/qodercli.json) [🌐](https://qoder.com) | Qoder CLI - An AI programming assistant for int... | 1.2.8 | 2026-12-30 |
 | [qoderclicn](bucket/qoderclicn.json) [🌐](https://qoder.com.cn) | QoderWork CLI - A local file operation tool for... | 1.2.8 | 2026-12-30 |
-| [qwen-code](bucket/qwen-code.json) [🌐](https://qwen.ai/qwencode) | An open-source AI coding agent that lives in yo... | 0.35.0 | 2026-12-30 |
-| [rakazo](bucket/rakazo.json) [🌐](https://rakazo.com) | Open-source Grok Bot alternative. Choose your o... | 0.49.0 | 2026-12-30 |
+| [qwen-code](bucket/qwen-code.json) [🌐](https://qwen.ai/qwencode) | An open-source AI coding agent that lives in yo... | 0.35.1 | 2026-12-30 |
+| [rakazo](bucket/rakazo.json) [🌐](https://rakazo.com) | Open-source Grok Bot alternative. Choose your o... | 0.50.0 | 2026-12-30 |
 | [sshyard](bucket/sshyard.json) [🌐](https://sshyard.com) | Native desktop SSH / SFTP client with terminals... | 1.20.1 | 2026-12-30 |
 | [todayai](bucket/todayai.json) [🌐](https://todayai.cn) | 懂你所想，为你先行的个人 AI 助理（Today 中国版） | 1.32.2 | 2026-12-30 |
 | [uniterm](bucket/uniterm.json) [🌐](https://uniterm.net) | All-in-one terminal covering SSH, RDP, SFTP, da... | 2.3.1 | 2026-12-30 |
 | [weasel-nightly](bucket/weasel-nightly.json) [🌐](https://rime.im/) | Rime for Windows (Nightly Build) | 0.18.0.4.2fa60f0 | 2026-12-30 |
 | [zcode](bucket/zcode.json) [🌐](https://zcode.z.ai/en) | A full-featured Agentic Development Environment... | 4.2.4 | 2026-12-30 |
 | [bongocat](bucket/bongocat.json) [🌐](https://github.com/ayangweb/BongoCat) | 跨平台桌宠 BongoCat，为桌面增添乐趣！ | 2.4.2 | 2026-12-29 |
-| [codexplusplus](bucket/codexplusplus.json) [🌐](https://github.com/BigPizzaV3/CodexPlusPlus) | Codex App 的外部增强启动器和管理工具，通过 CDP ... | 2.9.27 | 2026-12-29 |
-| [cursor](bucket/cursor.json) [🌐](https://www.cursor.com/) | The AI Code Editor | 3.37.9 | 2026-12-29 |
+| [codexplusplus](bucket/codexplusplus.json) [🌐](https://github.com/BigPizzaV3/CodexPlusPlus) | Codex App 的外部增强启动器和管理工具，通过 CDP ... | 2.9.28 | 2026-12-29 |
 | [cursor-cli](bucket/cursor-cli.json) [🌐](https://cursor.com/cli) | Cursor CLI - run Cursor agents from the terminal | 2026.12.29-c9d2c23 | 2026-12-29 |
-| [cursor-local](bucket/cursor-local.json) [🌐](https://cursor.com/) | Cursor Local (Private Inference) - the Cursor A... | 3.37.9 | 2026-12-29 |
 | [cursor-local-cli](bucket/cursor-local-cli.json) [🌐](https://cursor.com/cli) | Cursor CLI (private inference build) - run Curs... | 2026.12.29-c9d2c23 | 2026-12-29 |
 | [ego-lite](bucket/ego-lite.json) [🌐](https://lite.ego.app/) | The fastest browser for AI agents to run browse... | 0.6.6.32 | 2026-12-29 |
-| [ferry](bucket/ferry.json) [🌐](https://ferryremote.com/) | Privacy-first remote desktop client: connects t... | 1.0.26 | 2026-12-29 |
 | [finch](bucket/finch.json) [🌐](https://finchwork.app/) | Lightweight, easy-to-use desktop AI agent with ... | 1.9.1 | 2026-12-29 |
 | [fluentcleaner](bucket/fluentcleaner.json) [🌐](https://github.com/builtbybel/FluentCleaner) | FluentCleaner is a modern Windows cleanup tool ... | 27.01.01 | 2026-12-29 |
-| [grok-build](bucket/grok-build.json) [🌐](https://grok.com/product/build) | Grok Build - the Cursor-based AI code editor fr... | 3.37.9 | 2026-12-29 |
 | [happier](bucket/happier.json) [🌐](https://happier.dev) | Multi-device control room for orchestrating AI ... | 0.2.31 | 2026-12-29 |
 | [openmausbot](bucket/openmausbot.json) [🌐](https://mausbot.com) | Open-source Grok Bot alternative — local-first... | 0.1.227 | 2026-12-29 |
 | [pibot](bucket/pibot.json) [🌐](https://pibot.space) | Open-source, local-first AI agent team for your... | 0.4.1 | 2026-12-29 |
@@ -102,7 +103,6 @@ scoop install zyqpkg/<app-name>
 | [misterdownloadmanager](bucket/misterdownloadmanager.json) [🌐](https://misterdownloadmanager.com) | Open-source, clean-room download manager writte... | 0.6.1 | 2026-12-20 |
 | [appubot](bucket/appubot.json) [🌐](https://appu.bot/) | Open-source AI teammates that work in the real ... | 2026.1220.1 | 2026-12-19 |
 | [syncclipboard](bucket/syncclipboard.json) [🌐](https://github.com/Jeric-X/SyncClipboard) | 跨平台剪贴板同步方案 / Cross-Platform Cipboard ... | 3.3.6 | 2026-12-19 |
-| [altserver](bucket/altserver.json) [🌐](https://altstore.io/) | A home for apps that push the boundaries of iOS... | 1.8.8 | 2026-12-18 |
 | [weasel](bucket/weasel.json) [🌐](https://rime.im/) | Rime for Windows | 0.18.0 | 2026-12-18 |
 | [intelligent-terminal](bucket/intelligent-terminal.json) [🌐](https://github.com/microsoft/intelligent-terminal) | A fork of Windows Terminal with native agent in... | 0.3.3491.0 | 2026-12-17 |
 | [rscode](bucket/rscode.json) [🌐](https://rscode.app/) | Visual Studio Code rebuilt as a native app in R... | 1.151.0.3 | 2026-12-17 |
