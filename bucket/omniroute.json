@@ -1,12 +1,12 @@
 {
-    "version": "3.8.56",
+    "version": "3.8.57",
     "description": "Free AI gateway for connecting AI coding tools to multiple providers.",
     "homepage": "https://github.com/diegosouzapw/OmniRoute",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/diegosouzapw/OmniRoute/releases/download/v3.8.56/OmniRoute.3.8.56.exe#/dl.7z",
-            "hash": "003039dcc454ac0ed8c0889ff4c8c0fa590cf8356a57083147a18b1907bb336a",
+            "url": "https://github.com/diegosouzapw/OmniRoute/releases/download/v3.8.57/OmniRoute.3.8.57.exe#/dl.7z",
+            "hash": "22de23ec21192081309c2211518f4abb323b067743cfce2aec7dd5131e049ab1",
             "installer": {
                 "script": [
                     "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
