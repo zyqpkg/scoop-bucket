@@ -1,5 +1,5 @@
 {
-    "version": "1.7.2",
+    "version": "1.7.1",
     "description": "OrcaTerm (腾讯云智能终端) - 连接 AI Agent、代码与云服务器的高效易用 AI 终端工具",
     "homepage": "https://orcaterm.com/",
     "license": {
@@ -10,7 +10,7 @@
     "architecture": {
         "64bit": {
             "url": "https://orcaterm-desktop-1258344699.cos.accelerate.myqcloud.com/release/latest/OrcaTerm-latest-win-x64.exe#/dl.7z",
-            "hash": "0d3188d96b66eef14da77ad49326c954a00feb5a14a82f6f8ba00c6fabedaaf7"
+            "hash": "6d730c42e8f56422a28c7091a5dbaf4631f0f3bba5b7a1e094772c2f5ca39c36"
         }
     },
     "installer": {
