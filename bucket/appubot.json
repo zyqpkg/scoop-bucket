@@ -1,5 +1,5 @@
 {
-    "version": "2027.102.1",
+    "version": "2027.102.2",
     "description": "Open-source AI teammates that work in the real apps on your own computer, phone and chat apps.",
     "homepage": "https://appu.bot/",
     "license": {
@@ -8,13 +8,13 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sarthakguptadev/AppuBot/releases/download/v2027.102.1/AppuBot-Setup-x64.exe#/dl.7z",
-            "hash": "ec817ed511ea359a884377be63f378aa913f037b5fe70c4aa6c40d85b0cdff42",
+            "url": "https://github.com/sarthakguptadev/AppuBot/releases/download/v2027.102.2/AppuBot-Setup-x64.exe#/dl.7z",
+            "hash": "c1d3e1f25e4380aa1ff2cc8a82ed42017474748285be5acaeaabace01ddc956f",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
         },
         "arm64": {
-            "url": "https://github.com/sarthakguptadev/AppuBot/releases/download/v2027.102.1/AppuBot-Setup-arm64.exe#/dl.7z",
-            "hash": "49b903bf7b160e02dc033d31e599b54ecb829e757fbde30c8748d48d48d415b1",
+            "url": "https://github.com/sarthakguptadev/AppuBot/releases/download/v2027.102.2/AppuBot-Setup-arm64.exe#/dl.7z",
+            "hash": "99b6c5ffd05de0d19c8e64cef1ac4f1f11d6a105a662250d095316d69bc3afcf",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\""
         }
     },
