@@ -1,5 +1,5 @@
 {
-    "version": "1.0.28",
+    "version": "1.0.29",
     "description": "Privacy-first remote desktop client: connects to Mac Screen Sharing, Windows RDP and Linux VNC with zero telemetry",
     "homepage": "https://ferryremote.com/",
     "license": "Freeware",
@@ -11,13 +11,13 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/reallinzc/ferry-releases/releases/download/windows-v1.0.28/Ferry-windows-v1.0.28-x64-winui-portable.zip",
-            "hash": "2f3b9d30b5fa79bcd494f89eb525fcfe43dd955aecd43fb2f33e418a12b194e5",
+            "url": "https://github.com/reallinzc/ferry-releases/releases/download/windows-v1.0.29/Ferry-windows-v1.0.29-x64-winui-portable.zip",
+            "hash": "29a77d3ba37b4309217bfb34dcf96ab4f33a9a74b4722155d70068f4d5ad9c67",
             "extract_dir": "Ferry-windows-x64"
         },
         "arm64": {
-            "url": "https://github.com/reallinzc/ferry-releases/releases/download/windows-v1.0.28/Ferry-windows-v1.0.28-arm64-winui-portable.zip",
-            "hash": "fe2e3ecab31b426d615e6292cb94f6fb3b9f51a873d567e671f894c880d37472",
+            "url": "https://github.com/reallinzc/ferry-releases/releases/download/windows-v1.0.29/Ferry-windows-v1.0.29-arm64-winui-portable.zip",
+            "hash": "2d241389048b1803ba80814f2584a34479ecaa75a4b4a9a42be3d1ff2f400d9b",
             "extract_dir": "Ferry-windows-arm64"
         }
     },

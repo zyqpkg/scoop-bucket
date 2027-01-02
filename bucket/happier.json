@@ -1,5 +1,5 @@
 {
-    "version": "0.2.31",
+    "version": "0.2.32",
     "description": "Multi-device control room for orchestrating AI coding agents (Claude Code, Codex, OpenCode, Pi, Cursor, Grok, Kimi, Qwen and more), fully end-to-end encrypted",
     "homepage": "https://happier.dev",
     "license": "MIT",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/happier-dev/happier/releases/download/ui-desktop-v0.2.31/happier-ui-desktop-windows-x86_64-v0.2.31.exe#/dl.7z",
-            "hash": "f5bc7d1b82d40d0bdcea29b3069a3743f95a765ed0adc5f67adb92e12bd11002"
+            "url": "https://github.com/happier-dev/happier/releases/download/ui-desktop-v0.2.32/happier-ui-desktop-windows-x86_64-v0.2.32.exe#/dl.7z",
+            "hash": "6c83b9462b8ce9272a31ba40d424330b5a56b8516dbf9b677e37198da17fc513"
         }
     },
     "installer": {

@@ -1,10 +1,10 @@
 {
-    "version": "0.29.2",
+    "version": "0.29.4",
     "description": "Daemon that runs inside a Cua Space: processes, files, desktop and streaming over gRPC on port 3211",
     "homepage": "https://cua.ai",
     "license": "FSL-1.1-MIT",
-    "url": "https://github.com/trycua/cua/releases/download/cua-spacesd-v0.29.2/cua-spacesd-x86_64-pc-windows-msvc.zip",
-    "hash": "04ac6d8219d73c63085c581a379913743b8ca2cb377cf7a5abe405ec2dad161f",
+    "url": "https://github.com/trycua/cua/releases/download/cua-spacesd-v0.29.4/cua-spacesd-x86_64-pc-windows-msvc.zip",
+    "hash": "897bd0982e435efb6756db33651d1f5965bc47852cbe6692c56c5629416b7e7b",
     "bin": "cua-spacesd.exe",
     "checkver": {
         "script": [
